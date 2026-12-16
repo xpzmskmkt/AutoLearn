@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/package.json
+!/package-lock.json
+!/src/
+!/src/*.js
+!/scripts/
+!/scripts/*.cjs
+!/webview/
+!/webview/WebView2Host.cs
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.md
+!/THIRD-PARTY-NOTICES.txt
