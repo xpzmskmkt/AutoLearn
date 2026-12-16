@@ -1,0 +1,19 @@
+{
+  "name": "autolearn-local",
+  "version": "2.2.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/main.js --ui",
+    "test": "node --test scripts/p2.cjs scripts/p1.cjs scripts/p1-files.cjs scripts/mixed-forms.cjs scripts/blank-input.cjs scripts/catalog-load.cjs scripts/confirmation.cjs scripts/submit-flow.cjs && node scripts/check.cjs",
+    "test:edge": "node scripts/blank-edge.cjs && node scripts/mixed-edge.cjs && node scripts/p1-edge.cjs && node scripts/p2-edge.cjs",
+    "build": "node scripts/build.cjs",
+    "verify": "node scripts/check.cjs --dist"
+  },
+  "devDependencies": {
+    "@yao-pkg/pkg": "6.26.3",
+    "playwright-core": "1.66.0"
+  }
+}
